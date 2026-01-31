@@ -1,0 +1,2 @@
+nama,phone,alamat,tanggal_dikirim,pengiriman,items,total_harga,tanggal_order,status
+audrey,87654321,antapani,2026-02-04,Ambil di Tempat,"[{""produk"": ""brownies"", ""harga"": 15000, ""quantity"": 1, ""subtotal"": 15000}, {""produk"": ""kopi susu"", ""harga"": 10000, ""quantity"": 2, ""subtotal"": 20000}]",35000,2026-01-31 22:35,Dikonfirmasi
